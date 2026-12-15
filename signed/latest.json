@@ -1,0 +1,39 @@
+{
+  "v": 1,
+  "release": 1,
+  "commit": "",
+  "version": "8512bfea0954c385ab161fd0",
+  "manifest": {
+    "format": 2,
+    "release": 1,
+    "version": "8512bfea0954c385ab161fd0",
+    "files": [
+      {
+        "name": "mlib_engine.py",
+        "sha256": "ef4e072e6d8dec08371cacb4100e08202b69242a539faa38aba5159c23a85e9f"
+      },
+      {
+        "name": "requirements.txt",
+        "sha256": "3910a52ba4548db5047862c87a613eedc22d98299b927508a10f30412065c78b"
+      },
+      {
+        "name": "app.py",
+        "sha256": "fc33fe8b4ab0d1875c0beab09181041ea564152b1d10423b19723699628d46c4"
+      },
+      {
+        "name": "music_catalog.py",
+        "sha256": "191a97c23d0838df80febe273c5eb9c83a54f96e5b122a391b90ca7fb462d2f0"
+      }
+    ],
+    "signature": "5b5839cb219886ec3ca596a602e3dcbd1004d97004c47f600bd4ab99e783958c7cdc233b46fd5fdf44706058d3a41f2fdc30e3d3a34e5fa649dd1add0bad4e02"
+  },
+  "pins": {
+    "ed25519PublicKey": "f7f812fd41d65337159513c7a967e75deeb8a06e2d16560c143bb6cab0ad5558",
+    "passkeyPins": {
+      "rpId": "mlib-sign.github.io",
+      "origin": "https://mlib-sign.github.io",
+      "credentialId": "peV9fhZVOBAxG2eusZo6uw",
+      "publicKey": "3059301306072a8648ce3d020106082a8648ce3d030107034200041a841004e5957dbf6b65233c225303b7a212ff949050b364b6cef9c9aca087cd5f2f5ead277db868c1d8cd01058a818743f7ee02cdc0c0ccf6f24a6904897839"
+    }
+  }
+}
