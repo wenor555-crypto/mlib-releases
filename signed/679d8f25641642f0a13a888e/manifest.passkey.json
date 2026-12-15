@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "alg": "ES256",
+  "credentialId": "peV9fhZVOBAxG2eusZo6uw",
+  "authenticatorData": "I4czFLYd4fwewIB6qDNHLKdIwYbvyKaTGxikZMocK-sdAAAAAA",
+  "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWjUyUEpXUVdRdkNoT29pT0dmaTk0Um1Od3RmVnd1S0Q5d2o2eHVOM0k1ZyIsIm9yaWdpbiI6Imh0dHBzOi8vbWxpYi1zaWduLmdpdGh1Yi5pbyIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+  "signature": "MEQCIEnvdmpN2s_Svd8rJJYBe7zZnrw8Q4uSvXJcPKSy9NtwAiB8_2HGR8qhPmg1RgZjD6wNdd4LkOWTv904ukNUG7hx9A"
+}
